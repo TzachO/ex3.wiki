@@ -1,4 +1,4 @@
-![](ex3/Photo.jpeg)
+![](https://github.com/TzachO/ex3/blob/main/Photo.jpeg?raw=true)![](ex3/Photo.jpeg)
 
 ## Test Times
 <table>
