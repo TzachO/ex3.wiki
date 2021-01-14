@@ -1,4 +1,4 @@
-Welcome to the ex3 wiki!
+![](ex3/Photo.jpeg)Welcome to the ex3 wiki!
 
 ## Test Times
 <table>
